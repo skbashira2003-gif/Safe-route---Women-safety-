@@ -20,7 +20,6 @@ import Destination from "./pages/Destination.jsx";
 import Profile from "./pages/profile.jsx";
 import SourceHub from "./pages/SourceHub.jsx";
 import TrustedContacts from "./pages/TrustedContacts.jsx";
-
 import "./app.css";
 
 // Common layout
