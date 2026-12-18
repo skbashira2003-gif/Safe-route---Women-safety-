@@ -11,7 +11,7 @@ import {
   CalendarDays,
 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import "./profile.css";
+import "./Profile.css";
 
 function Profile() {
   const navigate = useNavigate();
