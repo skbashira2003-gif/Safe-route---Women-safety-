@@ -1,0 +1,884 @@
+/* =====================================
+   SAFEROUTE - DESTINATION PAGE
+   PINK + BLACK THEME
+===================================== */
+
+.destination-page {
+  min-height: 100vh;
+  padding: 35px 5%;
+  background: #fff3f1;
+  color: #241719;
+  font-family: "DM Sans", sans-serif;
+}
+
+.destination-header {
+  margin-bottom: 28px;
+}
+
+.safety-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  border-radius: 30px;
+  background: #f9dce3;
+  color: #841d35;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.destination-header h1 {
+  margin: 15px 0 8px;
+  color: #241719;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(26px, 4vw, 38px);
+}
+
+.destination-header p {
+  color: #705d61;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.destination-container {
+  display: grid;
+  grid-template-columns: 380px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.destination-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+/* COMMON CARDS */
+
+.destination-card,
+.tracking-card,
+.route-details,
+.journey-timer-card,
+.emergency-alert-card,
+.travel-safety-note {
+  background: #fffdfd;
+  border: 1px solid #f1cbd2;
+  border-radius: 18px;
+  padding: 21px;
+  box-shadow: 0 5px 18px rgba(80, 25, 40, 0.05);
+}
+
+.destination-card h3,
+.tracking-card h3,
+.route-details h3,
+.journey-timer-card h3,
+.emergency-alert-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 17px;
+  color: #241719;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.destination-card h3 svg,
+.tracking-card h3 svg,
+.journey-timer-card h3 svg,
+.emergency-alert-card h3 svg {
+  color: #b32643;
+}
+
+/* LOCATION */
+
+.location-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px;
+  margin-bottom: 13px;
+  border: 1px solid #f1cbd2;
+  border-radius: 12px;
+  background: #fff3f1;
+  color: #704052;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.location-status svg {
+  flex-shrink: 0;
+  color: #b32643;
+}
+
+/* DESTINATION INPUT */
+
+.destination-input {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 49px;
+  padding: 0 14px;
+  margin-bottom: 14px;
+  border: 1.5px solid #e8b9c5;
+  border-radius: 12px;
+  background: #fff;
+  transition: 0.25s ease;
+}
+
+.destination-input:focus-within {
+  border-color: #b32643;
+  box-shadow: 0 0 0 3px rgba(179, 38, 67, 0.1);
+}
+
+.destination-input svg {
+  flex-shrink: 0;
+  color: #b32643;
+}
+
+.destination-input input {
+  width: 100%;
+  min-width: 0;
+  height: 45px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #241719;
+  font-size: 14px;
+}
+
+.destination-input input::placeholder {
+  color: #aa8f96;
+}
+
+/* BUTTONS */
+
+.find-route-btn,
+.tracking-start-btn,
+.tracking-stop-btn,
+.share-location-btn,
+.map-location-btn,
+.safe-arrival-btn,
+.extend-timer-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 15px;
+  border: none;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.find-route-btn,
+.tracking-start-btn,
+.safe-arrival-btn {
+  background: #b32643;
+  color: #fff;
+}
+
+.find-route-btn:hover,
+.tracking-start-btn:hover,
+.safe-arrival-btn:hover {
+  background: #841d35;
+  transform: translateY(-2px);
+}
+
+.find-route-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tracking-start-btn {
+  margin-top: 15px;
+}
+
+.tracking-stop-btn {
+  margin-top: 15px;
+  background: #241719;
+  color: #fff;
+}
+
+.tracking-stop-btn:hover {
+  background: #4b2632;
+}
+
+.share-location-btn {
+  margin-top: 11px;
+  border: 1px solid #e8b9c5;
+  background: #fff3f1;
+  color: #841d35;
+}
+
+.share-location-btn:hover {
+  background: #f9dce3;
+}
+
+/* TRACKING CARD */
+
+.tracking-card p {
+  margin: 0;
+  color: #705d61;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.tracking-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #23834c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ROUTE DETAILS */
+
+.route-details h3 {
+  margin-bottom: 14px;
+}
+
+.route-details > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1cbd2;
+  font-size: 13px;
+}
+
+.route-details > div:last-child {
+  border-bottom: none;
+}
+
+.route-details span {
+  color: #705d61;
+}
+
+.route-details strong {
+  color: #841d35;
+  text-align: right;
+}
+
+/* ERROR */
+
+.destination-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px;
+  border: 1px solid #efb6c3;
+  border-radius: 12px;
+  background: #fff0f2;
+  color: #a62b45;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.destination-error svg {
+  flex-shrink: 0;
+}
+
+/* JOURNEY TIMER */
+
+.journey-timer-card {
+  text-align: center;
+}
+
+.journey-timer-card h3 {
+  justify-content: flex-start;
+}
+
+.timer-display {
+  padding: 17px 10px;
+  margin: 10px 0;
+  border: 1px solid #f1cbd2;
+  border-radius: 14px;
+  background: #fff3f1;
+  color: #b32643;
+  font-size: clamp(30px, 5vw, 40px);
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+.journey-timer-card > p {
+  color: #705d61;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.extend-timer-btn {
+  margin: 10px 0;
+  border: 1px solid #e8b9c5;
+  background: #fff3f1;
+  color: #841d35;
+}
+
+.extend-timer-btn:hover {
+  background: #f9dce3;
+}
+
+.safe-arrival-btn {
+  margin-top: 13px;
+  background: #24834d;
+}
+
+.safe-arrival-btn:hover {
+  background: #17683b;
+}
+
+.timer-completed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 11px;
+  background: #e9f8ef;
+  color: #187343;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.timer-expired {
+  padding: 15px;
+  border: 1px solid #efb6c3;
+  border-radius: 12px;
+  background: #fff0f2;
+  color: #a62b45;
+  text-align: left;
+}
+
+.timer-expired svg {
+  margin-bottom: 8px;
+}
+
+.timer-expired strong {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 15px;
+}
+
+.timer-expired p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* EMERGENCY ALERT CARD */
+
+.emergency-alert-card {
+  border: 1.5px solid #efb6c3;
+  background: #fffdfd;
+}
+
+.emergency-alert-card h3 {
+  color: #a62b45;
+  margin-bottom: 10px;
+}
+
+.emergency-alert-card > p {
+  margin: 0 0 16px;
+  color: #705d61;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* CONTACT ITEM */
+
+.emergency-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px;
+  margin-bottom: 11px;
+  border: 1px solid #f1cbd2;
+  border-radius: 12px;
+  background: #fff3f1;
+}
+
+.emergency-contact-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.emergency-contact-info strong {
+  color: #241719;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.emergency-contact-info small {
+  color: #705d61;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.emergency-whatsapp-btn {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 39px;
+  padding: 9px 11px;
+  border: none;
+  border-radius: 9px;
+  background: #218b50;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.emergency-whatsapp-btn:hover {
+  background: #176d3d;
+  transform: translateY(-1px);
+}
+
+/* ADD CONTACT LINK */
+
+.emergency-contacts-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 43px;
+  margin: 12px 0;
+  border: 1px dashed #b32643;
+  border-radius: 10px;
+  color: #841d35;
+  background: #fff3f1;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.emergency-contacts-link:hover {
+  background: #f9dce3;
+}
+
+/* CALL 112 */
+
+.emergency-call-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 13px;
+  border-radius: 11px;
+  background: #a82035;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 800;
+  transition: 0.2s ease;
+}
+
+.emergency-call-btn:hover {
+  background: #7d1529;
+  transform: translateY(-1px);
+}
+
+.alert-warning {
+  padding: 11px;
+  margin: 13px 0 0 !important;
+  border-radius: 9px;
+  background: #fff0f2;
+  color: #a62b45 !important;
+  font-size: 11px !important;
+  line-height: 1.6;
+}
+
+/* SAFETY NOTE */
+
+.travel-safety-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fff3f1;
+}
+
+.travel-safety-note svg {
+  flex-shrink: 0;
+  color: #b32643;
+}
+
+.travel-safety-note p {
+  margin: 0;
+  color: #704052;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* MAP SECTION */
+
+.destination-map-section {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #f1cbd2;
+  border-radius: 18px;
+  background: #fffdfd;
+  box-shadow: 0 5px 18px rgba(80, 25, 40, 0.06);
+}
+
+.map-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px;
+}
+
+.map-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: #241719;
+  font-size: 17px;
+}
+
+.map-heading h3 svg {
+  color: #b32643;
+}
+
+.map-location-btn {
+  width: auto;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid #e8b9c5;
+  background: #fff3f1;
+  color: #841d35;
+  font-size: 12px;
+}
+
+.map-location-btn:hover {
+  background: #f9dce3;
+}
+
+.leaflet-map {
+  width: 100%;
+  height: 570px;
+  z-index: 1;
+  background: #f5e8ec;
+}
+
+.leaflet-container {
+  font-family: "DM Sans", sans-serif;
+}
+
+/* CURRENT LOCATION MARKER */
+
+.current-location-marker {
+  border: none;
+  background: transparent;
+}
+
+.gps-marker {
+  width: 19px;
+  height: 19px;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #2678dc;
+  box-shadow: 0 0 0 7px rgba(38, 120, 220, 0.2);
+}
+
+/* MAP LEGEND */
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 17px 20px;
+  border-top: 1px solid #f1cbd2;
+}
+
+.map-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #704052;
+  font-size: 12px;
+}
+
+.map-legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.legend-current {
+  background: #2678dc;
+}
+
+.legend-route {
+  background: #b32643;
+}
+
+.legend-trail {
+  background: #2878d0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .destination-container {
+    grid-template-columns: 330px minmax(0, 1fr);
+    gap: 17px;
+  }
+
+  .leaflet-map {
+    height: 520px;
+  }
+}
+
+@media (max-width: 800px) {
+  .destination-page {
+    padding: 25px 4%;
+  }
+
+  .destination-container {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-sidebar {
+    order: 2;
+  }
+
+  .destination-map-section {
+    order: 1;
+  }
+
+  .leaflet-map {
+    height: 430px;
+  }
+}
+
+@media (max-width: 500px) {
+  .destination-page {
+    padding: 20px 13px;
+  }
+
+  .destination-header h1 {
+    font-size: 27px;
+  }
+
+  .destination-card,
+  .tracking-card,
+  .route-details,
+  .journey-timer-card,
+  .emergency-alert-card,
+  .travel-safety-note {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .map-heading {
+    padding: 14px;
+  }
+
+  .map-heading h3 {
+    font-size: 14px;
+  }
+
+  .leaflet-map {
+    height: 350px;
+  }
+
+  .emergency-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .emergency-whatsapp-btn {
+    width: 100%;
+  }
+
+  .map-legend {
+    gap: 11px;
+    padding: 13px;
+  }
+
+  .map-legend span {
+    font-size: 11px;
+  }
+}
+
+/* MAP LEGEND OVERRIDE */
+
+.destination-page .map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  padding: 14px;
+}
+
+.destination-page .map-legend span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #241719;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.destination-page .map-legend span::before {
+  content: "";
+  position: static;
+  display: block;
+  width: 26px;
+  height: 5px;
+  border-radius: 5px;
+  background: #b32643;
+}
+
+.destination-page .map-legend .legend-current::before {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #16a34a;
+}
+
+.destination-page .map-legend .legend-trail::before {
+  height: 0;
+  border-top: 4px dashed #2674c8;
+  border-radius: 0;
+  background: none;
+}
+
+/* CURRENT LOCATION DOT */
+
+.destination-page .gps-marker {
+  background: #16a34a;
+}
+
+/* PLAN YOUR ROUTE CARD */
+
+.route-planner {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 22px;
+  gap: 12px;
+  border-radius: 18px;
+  box-sizing: border-box;
+}
+
+/* PLAN YOUR ROUTE HEADING */
+
+.route-planner h2 {
+  margin: 0 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1.3;
+  color: #241719;
+}
+
+/* DESTINATION LABEL */
+
+.route-planner label {
+  display: block;
+  margin: 0;
+  color: #241719;
+}
+
+/* REMOVE INNER INPUT BORDER */
+
+.route-planner input {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+/* INPUT OUTER BOX */
+
+.destination-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e8b9c5;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* FIND ROUTE BUTTON */
+
+.find-route-btn {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 11px;
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+/* CURRENT LOCATION BUTTON */
+
+.current-location-btn {
+  width: 100%;
+  min-height: 46px;
+  border-radius: 11px;
+  margin-top: 8px;
+}
+
+/* RESPONSIVE ALIGNMENT */
+
+@media (max-width: 768px) {
+  .route-planner {
+    width: 100%;
+    padding: 18px;
+  }
+}
+
+/* REMOVE INNER DESTINATION INPUT BORDER */
+
+input[placeholder="Enter destination"],
+input[placeholder="Enter destination"]:focus,
+input[placeholder="Enter destination"]:active {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+/* KEEP ONLY OUTER DESTINATION BOX BORDER */
+
+.destination-input {
+  border: 1px solid #e8b9c5 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.destination-input:focus-within {
+  outline: none !important;
+  box-shadow: none !important;
+}

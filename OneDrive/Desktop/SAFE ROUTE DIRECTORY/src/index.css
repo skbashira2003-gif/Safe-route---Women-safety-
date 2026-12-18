@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #45170e;
+  background: #fff4ea;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  background: #fff4ea;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Playfair Display", serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: "DM Sans", sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+/* Remove double input and textarea borders */
+
+input,
+textarea,
+select {
+  box-sizing: border-box;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Simple single border */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border: 1px solid #d94713 !important;
+}
+
+/* Prevent nested-looking input appearance */
+input,
+textarea {
+  appearance: none;
+  -webkit-appearance: none;
+  background-clip: padding-box;
+}
+
+/* Remove extra inner border */
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+  margin: 0;
+}
+/* Global input reset */
+input,
+textarea,
+select {
+  border: 1px solid #f4d9c9 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border: 1px solid #d94713 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove nested pseudo decorations */
+input::before,
+input::after,
+textarea::before,
+textarea::after {
+  display: none !important;
+  content: none !important;
+}
