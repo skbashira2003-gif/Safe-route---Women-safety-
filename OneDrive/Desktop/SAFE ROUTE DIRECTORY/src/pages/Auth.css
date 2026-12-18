@@ -1,0 +1,650 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700;800&display=swap");
+
+/* ==============================
+   GLOBAL
+============================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-page {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden auto;
+  background: #fff3f1;
+  font-family: Inter, system-ui, sans-serif;
+  color: #241719;
+  container-type: inline-size;
+}
+
+/* ==============================
+   MAIN AUTH CONTAINER
+============================== */
+
+.auth {
+  --u: min(0.082vw, 0.125vh);
+
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  overflow: hidden;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-items: center;
+
+  background: linear-gradient(135deg, #fff3f1, #f9dce3);
+  animation: page-flip 0.8s ease-out both;
+}
+
+.auth-wave {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero,
+.card {
+  position: relative;
+  grid-row: 1;
+  z-index: 1;
+}
+
+/* ==============================
+   LEFT HERO SECTION
+============================== */
+
+.hero {
+  grid-column: 1;
+  width: calc(440 * var(--u));
+  height: calc(735 * var(--u));
+}
+
+.brand {
+  position: absolute;
+  left: calc(58 * var(--u));
+  top: calc(52 * var(--u));
+
+  display: flex;
+  align-items: center;
+  gap: calc(20 * var(--u));
+  white-space: nowrap;
+}
+
+.logo {
+  width: calc(100 * var(--u));
+  height: calc(116 * var(--u));
+}
+
+.name {
+  font-size: calc(52 * var(--u));
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: #451b29;
+}
+
+.name span {
+  color: #b32643;
+}
+
+.tag {
+  font-size: calc(21 * var(--u));
+  font-weight: 600;
+  color: #704052;
+}
+
+.hero h1 {
+  position: absolute;
+  left: calc(57 * var(--u));
+  top: calc(208 * var(--u));
+
+  font-size: calc(46 * var(--u));
+  line-height: 1.13;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #451b29;
+}
+
+.swoosh {
+  position: absolute;
+  left: calc(68 * var(--u));
+  top: calc(370 * var(--u));
+  width: calc(242 * var(--u));
+}
+
+.hero ul {
+  position: absolute;
+  left: calc(60 * var(--u));
+  top: calc(423 * var(--u));
+
+  list-style: none;
+  display: grid;
+  gap: calc(10 * var(--u));
+}
+
+.hero li {
+  display: flex;
+  align-items: center;
+  gap: calc(16 * var(--u));
+
+  font-size: calc(22 * var(--u));
+  font-weight: 500;
+  white-space: nowrap;
+  color: #451b29;
+}
+
+.hero li span {
+  display: grid;
+  place-items: center;
+
+  width: calc(42 * var(--u));
+  height: calc(42 * var(--u));
+
+  border-radius: 50%;
+  background: #f9dce3;
+  color: #b32643;
+}
+
+.hero li svg {
+  width: 62%;
+  height: 62%;
+}
+
+.script {
+  position: absolute;
+  left: calc(94 * var(--u));
+  top: calc(656 * var(--u));
+
+  font: 600 calc(33 * var(--u)) Caveat, cursive;
+  white-space: nowrap;
+  color: #b32643;
+}
+
+/* ==============================
+   LOGIN / REGISTER CARD
+============================== */
+
+.card {
+  grid-column: 2;
+
+  width: calc(461 * var(--u));
+  height: auto;
+
+  padding: calc(46 * var(--u)) calc(41 * var(--u))
+    calc(40 * var(--u));
+
+  border-radius: calc(44 * var(--u));
+  background: #fffdfd;
+
+  box-shadow: 0 8px 30px rgba(69, 27, 41, 0.10);
+  text-align: center;
+}
+
+.card h2 {
+  font-size: calc(42 * var(--u));
+  font-weight: 800;
+  line-height: 1.2;
+  color: #451b29;
+}
+
+.sub {
+  font-size: calc(21 * var(--u));
+  font-weight: 500;
+  margin: calc(10 * var(--u)) 0 calc(33 * var(--u));
+  color: #705d61;
+}
+
+/* ==============================
+   INPUT FIELDS
+============================== */
+
+.field,
+.google,
+.primary {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: calc(63 * var(--u));
+  border-radius: calc(20 * var(--u));
+}
+
+.field {
+  gap: calc(20 * var(--u));
+  padding: 0 calc(19 * var(--u));
+  margin-bottom: calc(16 * var(--u));
+
+  border: 1.5px solid #edcbd3;
+  background: #fff9fa;
+}
+
+.field:focus-within {
+  border-color: #b32643;
+  box-shadow: 0 0 0 3px rgba(179, 38, 67, 0.08);
+}
+
+.field > svg {
+  width: calc(27 * var(--u));
+  height: calc(27 * var(--u));
+  color: #841d35;
+  flex: none;
+}
+
+.field input {
+  flex: 1;
+  min-width: 0;
+
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+  height: auto !important;
+
+  color: #241719;
+  font: 500 calc(20 * var(--u)) Inter, sans-serif;
+}
+
+.field input::placeholder {
+  color: #95858a;
+}
+
+/* Chrome autofill */
+
+.field input:-webkit-autofill {
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: #241719;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+button {
+  border: 0;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid #b32643;
+  outline-offset: 2px;
+}
+
+.eye svg {
+  display: block;
+  width: calc(27 * var(--u));
+  height: calc(27 * var(--u));
+  fill: none;
+  stroke: #704052;
+  stroke-width: 2;
+}
+
+.primary {
+  justify-content: center;
+  margin-top: calc(29 * var(--u));
+
+  background: linear-gradient(90deg, #b32643, #d64b68);
+  color: #fff;
+
+  font-size: calc(24 * var(--u));
+  font-weight: 700;
+
+  box-shadow: 0 5px 14px rgba(179, 38, 67, 0.22);
+  transition: 0.2s ease;
+}
+
+.primary:hover {
+  background: linear-gradient(90deg, #841d35, #b32643);
+  transform: translateY(-2px);
+}
+
+.link {
+  color: #b32643;
+  font-size: calc(19 * var(--u));
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #841d35;
+}
+
+.primary + .link {
+  margin-top: calc(27 * var(--u));
+}
+
+/* ==============================
+   OR DIVIDER
+============================== */
+
+.or {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: calc(14 * var(--u));
+
+  margin: calc(17 * var(--u)) 0 calc(15 * var(--u));
+
+  font-size: calc(19 * var(--u));
+  color: #705d61;
+}
+
+.or::before,
+.or::after {
+  content: "";
+  width: calc(25 * var(--u));
+  height: 1.5px;
+  background: #edcbd3;
+}
+
+/* ==============================
+   GOOGLE BUTTON
+============================== */
+
+.google {
+  justify-content: center;
+  gap: calc(17 * var(--u));
+
+  border: 1.5px solid #edcbd3;
+  background: #fffdfd;
+
+  font-size: calc(20 * var(--u));
+  font-weight: 500;
+  color: #451b29;
+
+  transition: 0.2s ease;
+}
+
+.google:hover {
+  background: #fce8ec;
+  border-color: #b32643;
+}
+
+.google svg {
+  width: calc(29 * var(--u));
+  height: calc(29 * var(--u));
+}
+
+.signup {
+  margin-top: calc(24 * var(--u));
+  font-size: calc(19 * var(--u));
+  font-weight: 500;
+  color: #451b29;
+}
+
+/* ==============================
+   SHOW PASSWORD
+============================== */
+
+.show {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: calc(17 * var(--u));
+  color: #451b29;
+}
+
+.show span {
+  margin-left: auto;
+  color: #b32643;
+  font-weight: 600;
+}
+
+/* ==============================
+   REGISTER PAGE
+============================== */
+
+.reg .auth-wave {
+  transform: scaleX(-1);
+}
+
+@media (min-width: 701px) {
+  .auth.reg .hero {
+    grid-column: 2;
+  }
+
+  .auth.reg .card {
+    grid-column: 1;
+    padding-top: calc(30 * var(--u));
+  }
+
+  .reg .sub {
+    margin: calc(8 * var(--u)) 0 calc(18 * var(--u));
+  }
+
+  .reg .field {
+    height: calc(54 * var(--u));
+    margin-bottom: calc(12 * var(--u));
+  }
+
+  .reg .primary {
+    height: calc(56 * var(--u));
+    margin-top: calc(14 * var(--u));
+  }
+
+  .reg .google {
+    height: calc(54 * var(--u));
+  }
+
+  .reg .or {
+    margin: calc(12 * var(--u)) 0;
+  }
+
+  .reg .signup {
+    margin-top: calc(16 * var(--u));
+  }
+}
+
+/* ==============================
+   ANIMATIONS
+============================== */
+
+@keyframes page-flip {
+  from {
+    transform: perspective(1800px) rotateY(-90deg);
+    opacity: 0;
+  }
+  to {
+    transform: perspective(1800px) rotateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes page-flip-back {
+  from {
+    transform: perspective(1800px) rotateY(90deg);
+    opacity: 0;
+  }
+  to {
+    transform: perspective(1800px) rotateY(0);
+    opacity: 1;
+  }
+}
+
+.auth.reg {
+  animation-name: page-flip-back;
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 700px) {
+  .auth-page {
+    position: relative;
+    min-height: 100vh;
+    height: auto;
+    overflow: auto;
+    padding: 24px 16px;
+  }
+
+  .auth {
+    --u: min(0.22cqw, 1px);
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    padding: 24px 0;
+    overflow: visible;
+    gap: 25px;
+  }
+
+  .auth-wave {
+    display: none;
+  }
+
+  .hero,
+  .card {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .hero {
+    padding: 10px 0;
+  }
+
+  .brand,
+  .hero h1,
+  .swoosh,
+  .hero ul,
+  .script {
+    position: static;
+  }
+
+  .brand {
+    gap: 12px;
+    white-space: normal;
+  }
+
+  .logo {
+    width: 65px;
+    height: 75px;
+  }
+
+  .name {
+    font-size: 32px;
+  }
+
+  .tag {
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    margin-top: 22px;
+    font-size: 30px;
+  }
+
+  .swoosh {
+    display: block;
+    width: 160px;
+    margin: 12px 0;
+  }
+
+  .hero ul {
+    gap: 10px;
+  }
+
+  .hero li {
+    font-size: 15px;
+    gap: 12px;
+  }
+
+  .hero li span {
+    width: 34px;
+    height: 34px;
+  }
+
+  .script {
+    display: block;
+    margin-top: 15px;
+    font-size: 27px;
+  }
+
+  .card {
+    --u: min(0.22cqw, 1px);
+
+    padding: 30px 22px;
+    border-radius: 25px;
+  }
+
+  .card h2 {
+    font-size: 30px;
+  }
+
+  .sub {
+    font-size: 15px;
+    margin: 10px 0 22px;
+  }
+
+  .field,
+  .google,
+  .primary {
+    height: 52px;
+    border-radius: 13px;
+  }
+
+  .field {
+    gap: 12px;
+    padding: 0 13px;
+    margin-bottom: 13px;
+  }
+
+  .field > svg,
+  .eye svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .field input {
+    font-size: 14px;
+  }
+
+  .primary {
+    margin-top: 20px;
+    font-size: 17px;
+  }
+
+  .link,
+  .signup,
+  .or {
+    font-size: 14px;
+  }
+
+  .google {
+    font-size: 15px;
+  }
+
+  .google svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .show {
+    font-size: 13px;
+  }
+
+  .auth.reg .hero,
+  .auth.reg .card {
+    grid-column: auto;
+  }
+}
