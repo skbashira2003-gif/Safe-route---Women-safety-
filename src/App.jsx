@@ -19,8 +19,12 @@ import MyJourney from "./pages/MyJourney.jsx";
 import Destination from "./pages/Destination.jsx";
 import Profile from "./pages/Profile.jsx";
 import SourceHub from "./pages/SourceHub.jsx";
+
 import TrustedContacts from "./pages/Trustedcontacts.jsx";
-import "./app.css";
+import "./App.css";
+
+
+
 
 // Common layout
 function Layout({ children }) {
