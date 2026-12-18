@@ -18,7 +18,7 @@ import Dashboard from "./pages/Dashboard.jsx";
 import MyJourney from "./pages/MyJourney.jsx";
 import Destination from "./pages/Destination.jsx";
 import Profile from "./pages/Profile.jsx";
-import SourceHub from "./pages/SourceHub.jsx";
+import SOSHub from "./pages/SOSHub.jsx";
 
 import TrustedContacts from "./pages/Trustedcontacts.jsx";
 import "./App.css";
@@ -108,10 +108,10 @@ function App() {
         />
 
         <Route
-          path="/sourcehub"
+          path="/soshub"
           element={
             <Layout>
-              <SourceHub />
+              <SOSHub />
             </Layout>
           }
         />
