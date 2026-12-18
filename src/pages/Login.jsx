@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
-import "./auth.css";
+import "./Auth.css";
 
 const Icon = ({ d, className }) => (
   <svg className={className} viewBox="0 0 24 24" aria-hidden="true">
